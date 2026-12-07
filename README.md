@@ -61,8 +61,10 @@ Resources
 | | [Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter 3rd Edition](https://www.amazon.com/dp/109810403X?ref=ppx_yo2ov_dt_b_fed_asin_title) | 2025-10 |  O'Reilly Books on Amazon |
 |||||
 | Another O'Reilly book I highly recommend is the PyTorch Pocket Reference,  by Joe Papa | [PyTorch Pocket Reference Guide: Building and Deploying deep learning models](https://www.amazon.com/s?k=pytorch+pocket+reference) | <a href="https://github.com/tzucker02/course_material/raw/main/PyTorch%20Pocket%20Reference_%20Building%20and%20Deploying%20Deep%20Learning%20Models.pdf"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/d63756ea-34b3-41be-81c6-03e9de695d90/d1sz4ad-f167cb71-14d5-4189-bf72-79baa4b9f522.jpg/v1/fill/w_256,h_256,q_75,strp/adobe_acrobat_pdf_icon_by_reeses09_d1sz4ad-fullview.jpg" width = "20" height = "20" ></a>  |  O'Reilly Books on Amazon |
+|||||
 | On the subject of PyTorch, don't forget the Packt book Machine Learning with PyTorch and Scikit-Learn | Get it from [Amazon](https://www.amazon.com/dp/1801819319?lv=shuf&channelId=481&plpRedirect=mhFallback) | <a href="https://github.com/tzucker02/course_material/raw/main/Machine%20Learning%20with%20PyTorch%20and%20Scikit-Learn.pdf
 "><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/d63756ea-34b3-41be-81c6-03e9de695d90/d1sz4ad-f167cb71-14d5-4189-bf72-79baa4b9f522.jpg/v1/fill/w_256,h_256,q_75,strp/adobe_acrobat_pdf_icon_by_reeses09_d1sz4ad-fullview.jpg" width = "20" height = "20" ></a> | |
+|||||
 
 # Other Readings
 [<img src="https://image.pngaaa.com/286/1053286-middle.png" height = "25" width = "35"></a>](#Top)
