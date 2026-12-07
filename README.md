@@ -60,7 +60,7 @@ Resources
 | | [Fluent Python: Clear, Concise, and Effective Programming 2nd Edition](https://www.amazon.com/dp/1492056359?ref=ppx_yo2ov_dt_b_fed_asin_title) | 2025-10 | O'Reilly Books on Amazon  |
 | | [Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter 3rd Edition](https://www.amazon.com/dp/109810403X?ref=ppx_yo2ov_dt_b_fed_asin_title) | 2025-10 |  O'Reilly Books on Amazon |
 |||||
-| Another O'Reilly book I highly recommend is the PyTorch Pocket Reference,  by Joe Papa || <a href="https://github.com/tzucker02/course_material/raw/main/PyTorch%20Pocket%20Reference_%20Building%20and%20Deploying%20Deep%20Learning%20Models.pdf"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/d63756ea-34b3-41be-81c6-03e9de695d90/d1sz4ad-f167cb71-14d5-4189-bf72-79baa4b9f522.jpg/v1/fill/w_256,h_256,q_75,strp/adobe_acrobat_pdf_icon_by_reeses09_d1sz4ad-fullview.jpg" width = "20" height = "20" ></a>  ||
+| Another O'Reilly book I highly recommend is the PyTorch Pocket Reference,  by Joe Papa || <a href="https://github.com/tzucker02/course_material/raw/main/PyTorch%20Pocket%20Reference_%20Building%20and%20Deploying%20Deep%20Learning%20Models.pdf"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/d63756ea-34b3-41be-81c6-03e9de695d90/d1sz4ad-f167cb71-14d5-4189-bf72-79baa4b9f522.jpg/v1/fill/w_256,h_256,q_75,strp/adobe_acrobat_pdf_icon_by_reeses09_d1sz4ad-fullview.jpg" width = "20" height = "20" ></a>  | [On Amazon](https://www.amazon.com/s?k=pytorch+pocket+reference) |
 
 # Other Readings
 [<img src="https://image.pngaaa.com/286/1053286-middle.png" height = "25" width = "35"></a>](#Top)
